@@ -1,0 +1,14 @@
+Ejemplo 1:
+
+{
+  "tipo": "Seguridad",
+  "descripcion": "Falta de iluminación en un parque del barrio durante la noche"
+}
+
+
+Ejemplo 2:
+
+{
+  "tipo": "Movilidad",
+  "descripcion": "Semáforo dañado que está generando congestión vehicular en una avenida principal"
+}

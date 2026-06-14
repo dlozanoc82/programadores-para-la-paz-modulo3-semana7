@@ -1,0 +1,39 @@
+Prueba de registro de reportes:
+
+Primero se realizó una petición POST a la ruta:
+
+http://localhost:3000/reportes
+
+Enviando el siguiente JSON:
+
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+Al enviar esta información, el servidor recibe los datos mediante req.body, crea un nuevo reporte, le asigna un identificador y lo guarda dentro del arreglo reportes. La respuesta obtenida confirma que el reporte fue registrado correctamente:
+
+{
+  "mensaje": "Reporte registrado",
+  "reporte": {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+}
+
+Luego se realizó una petición GET a la ruta:
+
+http://localhost:3000/reportes
+
+Esta consulta permite obtener todos los reportes almacenados en el servidor. La respuesta muestra la lista de reportes registrados:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Esto demuestra que la aplicación puede recibir información mediante una petición POST, almacenarla temporalmente en el servidor y posteriormente mostrar los datos registrados mediante una petición GET.
